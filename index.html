@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Help Desk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2>🇮🇳 India Help Desk</h2>
+            <a href="#services">Explore Services</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Essential Indian Services in One Place</h1>
+        <p>Find important government services, information and official portals.</p>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Aadhaar, Passport, Scholarships..."
+        >
+
+<button id="resetSearch">Reset Search</button>
+
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Identity">Identity</button>
+        <button class="filter-btn" data-category="Education">Education</button>
+        <button class="filter-btn" data-category="Employment">Employment</button>
+        <button class="filter-btn" data-category="Healthcare">Healthcare</button>
+    </section>
+
+    <!-- Services -->
+    <main id="services">
+        <h2>Explore Government Services</h2>
+        <p id="resultCount"></p>
+        <div class="service-container" id="serviceContainer">
+
+            <article class="service-card" data-category="Identity">
+                <h3>Aadhaar Services</h3>
+                <p>Access Aadhaar-related information and services.</p>
+                <a href="https://uidai.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+            <article class="service-card" data-category="Identity">
+                <h3>PAN Card Services</h3>
+                <p>Find official income tax and PAN-related services.</p>
+                <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+            <article class="service-card" data-category="Identity">
+                <h3>Passport Services</h3>
+                <p>Explore passport application and related information.</p>
+                <a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+            <article class="service-card" data-category="Education">
+                <h3>National Scholarships</h3>
+                <p>Discover scholarship information and application services.</p>
+                <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+            <article class="service-card" data-category="Employment">
+                <h3>National Career Service</h3>
+                <p>Explore employment and career-related services.</p>
+                <a href="https://www.ncs.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+            <article class="service-card" data-category="Healthcare">
+                <h3>Ayushman Bharat</h3>
+                <p>Explore information about the national health protection scheme.</p>
+                <a href="https://pmjay.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+            </article>
+
+<article class="service-card" data-category="Education">
+    <h3>DigiLocker</h3>
+    <p>Access and verify your digital documents securely.</p>
+    <a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+</article>
+
+<article class="service-card" data-category="Identity">
+    <h3>Voter Services</h3>
+    <p>Find voter registration and election-related services.</p>
+    <a href="https://voters.eci.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+</article>
+
+<article class="service-card" data-category="Employment">
+    <h3>UPSC</h3>
+    <p>Explore civil services examination notifications.</p>
+    <a href="https://upsc.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+</article>
+
+<article class="service-card" data-category="Healthcare">
+    <h3>eSanjeevani</h3>
+    <p>Explore India's national telemedicine service.</p>
+    <a href="https://esanjeevani.mohfw.gov.in/" target="_blank" rel="noopener noreferrer">Visit Official Website ↗</a>
+</article>
+
+
+        </div>
+        <p id="emptyMessage" hidden>No matching services found.</p>
+    </main>
+
+<section class="about">
+    <h2>About India Help Desk</h2>
+    <p>
+        India Help Desk is an independent citizen information
+        directory designed to help people discover useful
+        government services and official portals across India.
+    </p>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 India Help Desk | Independent Citizen Information Directory</p>
+        <p>Always verify information on official government portals.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
